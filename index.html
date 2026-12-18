@@ -328,7 +328,7 @@ dialog a{display:block;color:var(--mint);margin:12px 0 18px}
       <button class="quiet" id="open-scripts" title="Редактор скриптов" aria-label="Редактор скриптов"><span data-icon="code"></span><span>Скрипты</span></button>
       <button class="quiet" id="help"><span data-icon="help"></span><span>Справка</span></button>
       <button class="primary" id="open"><span data-icon="folder"></span>Открыть модель</button>
-      <input id="file" type="file" accept=".wrl,.wrz,.obj,.stl,.glb,.gltf,.mtl,.png,.jpg,.jpeg,.webp,.bmp,.gif,.bin,.tga,.dds,.ktx2,.b3d,.fr3d" multiple hidden>
+      <input id="file" type="file" multiple hidden>
     </div>
   </header>
   <main class="app">
@@ -582,7 +582,7 @@ dialog a{display:block;color:var(--mint);margin:12px 0 18px}
         <button class="quiet" id="save-script-file"><span data-icon="save"></span>Сохранить .js</button>
         <button class="secondary" id="save-script-model" disabled><span data-icon="save"></span>Сохранить .b3d</button>
         <input type="file" id="script-file" accept=".js,.mjs,text/javascript" hidden>
-        <input type="file" id="script-bazis-files" accept=".fr3d,.b3d" multiple hidden>
+        <input type="file" id="script-bazis-files" multiple hidden>
       </div>
     </div>
     <div class="script-workspace">
@@ -612,7 +612,7 @@ dialog a{display:block;color:var(--mint);margin:12px 0 18px}
       <div class="script-tab"><h3>Консоль</h3><button class="quiet" id="clear-script-log">Очистить</button></div>
       <div id="script-log" role="log" aria-live="polite"><p>Запустите скрипт, чтобы увидеть результат.</p></div>
     </section>
-    <div class="script-footer"><span id="script-state" role="status">Готов</span><button class="secondary" id="script-show-model" hidden>Показать модель</button><span id="script-library-status">Файлы БАЗИС не добавлены</span><span>Версия 2.0.1</span></div>
+    <div class="script-footer"><span id="script-state" role="status">Готов</span><button class="secondary" id="script-show-model" hidden>Показать модель</button><span id="script-library-status">Файлы БАЗИС не добавлены</span><span>Версия 2.0.2</span></div>
   </dialog>
   <script>(()=>{/**
  * @license
